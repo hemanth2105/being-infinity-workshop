@@ -1,6 +1,7 @@
 const b = document.querySelector(".b");
 
-b.onclicklistner = function () {
-  document.querySelector(".h1").innerHTML = "<h1>Hello, there!</h1>";
+b.addEventListener("click", function () {
+  document.querySelector(".h1").textContent = "Hello, there!";
+
   document.querySelector(".h1").style.color = "blue";
-};
+});
